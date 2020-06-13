@@ -8,8 +8,8 @@ git clone https://github.com/chase1635321/Modality ~/Modality
 And add the following lines to your .bashrc
 
 ```
-alias radare2='radare2 -i /home/chase/github/r2angr/plugin.py'
-alias r2='r2 -i /home/chase/github/r2angr/plugin.py'
-export PYTHONPATH=$HOME/github/r2angr/src:$PYTHONPATH
+alias radare2='radare2 -i ~/Modality'
+alias r2='r2 -i ~/Modality'
+export PYTHONPATH= ~/Modality/src:$PYTHONPATH
 ```
 
